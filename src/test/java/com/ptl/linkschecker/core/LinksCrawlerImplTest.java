@@ -131,7 +131,7 @@ class LinksCrawlerImplTest {
                         java.net.http.HttpClient.newHttpClient(), java.time.Duration.ofSeconds(1), 1),
                 new com.ptl.linkschecker.service.LinkRetriever(),
                 new com.ptl.linkschecker.service.LinksManager(),
-                new com.ptl.linkschecker.config.SkippedSites(List.of()),
+                new com.ptl.linkschecker.core.SkippedSites(List.of()),
                 1);
 
         StringBuilder body = new StringBuilder("<html><body>");

@@ -1,4 +1,4 @@
-package com.ptl.linkschecker.config;
+package com.ptl.linkschecker.core;
 
 import java.net.URI;
 import java.util.List;

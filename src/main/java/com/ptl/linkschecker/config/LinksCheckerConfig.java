@@ -1,6 +1,7 @@
 package com.ptl.linkschecker.config;
 
 import com.ptl.linkschecker.core.LinksCrawler;
+import com.ptl.linkschecker.core.SkippedSites;
 import com.ptl.linkschecker.service.ContentRetriever;
 import com.ptl.linkschecker.service.LinkRetriever;
 import com.ptl.linkschecker.service.LinksManager;
