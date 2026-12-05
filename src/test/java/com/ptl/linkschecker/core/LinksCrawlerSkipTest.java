@@ -1,7 +1,6 @@
 package com.ptl.linkschecker.core;
 
 import com.ptl.linkschecker.config.LinksCheckerConfig;
-import com.ptl.linkschecker.config.SkippedSites;
 import com.ptl.linkschecker.domain.PageResult;
 import com.ptl.linkschecker.utils.ProgressCounter;
 import okhttp3.mockwebserver.MockResponse;
