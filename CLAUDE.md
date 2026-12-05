@@ -57,9 +57,13 @@ CheckCommand → LinksCrawler
 - `0` = "BORROWED" (in-progress sentinel)
 - 2xx = good, 3xx = redirect/moved, 4xx+ = bad
 
+**Architecture rules**: enforced by `ArchitectureTest` (Taikai on ArchUnit) on every `mvn test`. The full rule list is exported to `ARCHITECTURE.md` and imported here:
+
+@ARCHITECTURE.md
+
 ## Key Technical Details
 
-- Java 25, Spring Boot 4.1.0
+- Java 25, Spring Boot 4.2.0
 - `LinksManager` is stateful and shared — call `reset()` between crawls; it is only accessed from the crawl thread (workers return `FetchOutcome`s, state updates happen between waves)
 - 301/302 responses: `content` field holds the `Location` header value, not the body
 - Tests use OkHttp `MockWebServer` to simulate HTTP responses
